@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NetSecure - Web-based Nmap security scanner</title>
+<meta name="description" content="Run authorized Nmap scans from your browser, review results and download reports.">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b1020;color:#e8ecf7;line-height:1.65}
+a{color:#9b82ff}
+header,main,footer{max-width:860px;margin:0 auto;padding:0 22px}
+header{display:flex;align-items:center;justify-content:space-between;padding-top:26px;padding-bottom:10px}
+.brand{font-size:21px;font-weight:700;color:#fff;text-decoration:none}.brand b{color:#9b82ff}
+nav a{margin-left:18px;text-decoration:none;color:#c9d2e8;font-size:14px}
+nav a:hover{color:#fff}
+.hero{padding:54px 0 26px}
+.hero h1{font-size:40px;line-height:1.15;margin:0 0 14px;color:#fff}
+.hero p{font-size:18px;color:#aab3cf;max-width:640px;margin:0 0 24px}
+.btn{display:inline-block;background:linear-gradient(135deg,#7c5cff,#5b7bff);color:#fff;text-decoration:none;font-weight:600;padding:12px 22px;border-radius:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:30px 0}
+.card{background:#121a33;border:1px solid #232c47;border-radius:16px;padding:20px}
+.card h3{margin:0 0 6px;font-size:17px;color:#fff}
+.card p{margin:0;color:#aab3cf;font-size:15px}
+h1.doc{font-size:32px;color:#fff;margin:34px 0 6px}
+h2{font-size:20px;color:#fff;margin:30px 0 8px}
+p,li{color:#c9d2e8}
+.muted{color:#8792ae;font-size:14px}
+.note{background:#1a1840;border:1px solid #2c2763;border-radius:14px;padding:14px 18px;color:#d5ceff;margin:26px 0}
+footer{padding-top:30px;padding-bottom:40px;color:#8792ae;font-size:14px;border-top:1px solid #232c47;margin-top:44px}
+footer a{margin-right:16px}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="/home.html">Net<b>Secure</b></a>
+<nav><a href="/home.html">About</a><a href="/privacy.html">Privacy</a><a href="/terms.html">Terms</a><a href="/">Open the app</a></nav>
+</header>
+<main>
+<section class="hero">
+<h1>Run Nmap network scans from your browser.</h1>
+<p>NetSecure is a web-based security tool. Sign in with your Google account, start an authorized Nmap scan, review the results, keep a scan history and download reports, with nothing to install.</p>
+<a class="btn" href="/">Open the app</a>
+</section>
+<section class="grid">
+<div class="card"><h3>Choose a scan type</h3><p>Quick scan, service and version detection, specific ports, all TCP ports, host-up check and default scripts.</p></div>
+<div class="card"><h3>Read clear results</h3><p>See the Nmap output with open ports counted and the scan duration shown for every run.</p></div>
+<div class="card"><h3>Keep your history</h3><p>Your past scans are listed in your browser, and you can delete any of them one by one.</p></div>
+<div class="card"><h3>Download reports</h3><p>Export a scan as a text file, or save it as a PDF from your browser.</p></div>
+</section>
+<h2>How it works</h2>
+<ol>
+<li>Sign in with your Google account. NetSecure receives only your name and email address.</li>
+<li>Enter a target and pick a scan type.</li>
+<li>NetSecure runs Nmap on its server and shows you the output.</li>
+</ol>
+<div class="note"><strong>Authorized use only.</strong> Scan only systems you own or have written permission to test. While authorization controls are being built, scans are limited to the NetSecure server itself, and requests for any other target are rejected.</div>
+<h2>About</h2>
+<p>NetSecure is operated by Your Name. Questions or feedback: <a href="mailto:you@example.com">you@example.com</a>. Read our <a href="/privacy.html">privacy policy</a> and <a href="/terms.html">terms of service</a>.</p>
+</main>
+<footer>
+<a href="/home.html">About</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of service</a>
+<p>&copy; 2026 NetSecure. For authorized security testing only.</p>
+</footer>
+</body>
+</html>
